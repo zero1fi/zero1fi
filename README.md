@@ -3,6 +3,7 @@
 <a href="https://zero1fi.github.io/"><img src="assets/banner.svg" width="100%" alt="ZERO1FI — apps, sites, un jeu. Tout est gratuit." /></a>
 
 [![Site](https://img.shields.io/badge/le_site-zero1fi.github.io-d3141c?style=for-the-badge&labelColor=0d0b0c)](https://zero1fi.github.io/)
+[![Épure](https://img.shields.io/badge/nouveau-épure-ebe5d8?style=for-the-badge&labelColor=0d0b0c)](https://zero1fi.github.io/epure/)
 [![Aoze](https://img.shields.io/badge/aoze-aoze.fr-ebe5d8?style=for-the-badge&labelColor=0d0b0c)](https://aoze.fr)
 [![Ko-fi](https://img.shields.io/badge/soutenir-ko--fi-ebe5d8?style=for-the-badge&labelColor=0d0b0c&logo=kofi&logoColor=ebe5d8)](https://ko-fi.com/aoze_support)
 [![Profile views](https://komarev.com/ghpvc/?username=zero1fi&style=for-the-badge&color=d3141c&label=VUES)](https://github.com/zero1fi)
@@ -28,12 +29,15 @@ base:       France
 classe:     dev autodidacte
 style:      local d'abord / zéro placebo / tout s'annule
 langues:    [TypeScript, Rust, C#, JavaScript]
+nouveau:    Épure, monte ton PC avant de l'acheter
 en_cours:   le prochain chapitre
 ```
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 ## 収録作品 — Les chapitres
+
+<p align="center"><a href="https://github.com/zero1fi/epure"><img src="assets/card-epure.svg" width="100%" alt="Nouveau : Épure, configurateur PC en ligne, 21 contrôles de compatibilité, vue 3D." /></a></p>
 
 <table>
   <tr>
@@ -55,7 +59,7 @@ en_cours:   le prochain chapitre
 ## 武器 — L'arsenal
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,rust,cs,dotnet,react,tauri,nodejs,html,css,vite,cloudflare,git,windows,linux&perline=8&theme=dark" alt="TypeScript, JavaScript, Rust, C#, .NET, React, Tauri, Node.js, HTML, CSS, Vite, Cloudflare, Git, Windows, Linux" />
+  <img src="https://skillicons.dev/icons?i=ts,js,rust,cs,dotnet,react,nextjs,threejs,tauri,nodejs,html,css,vite,cloudflare,git,windows,linux&perline=8&theme=dark" alt="TypeScript, JavaScript, Rust, C#, .NET, React, Tauri, Node.js, HTML, CSS, Vite, Cloudflare, Git, Windows, Linux" />
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
