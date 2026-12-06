@@ -26,7 +26,7 @@ nom:        zero
 alias:      zero1fi
 base:       France
 classe:     dev autodidacte
-style:      local d'abord · zéro placebo · tout s'annule
+style:      local d'abord / zéro placebo / tout s'annule
 langues:    [TypeScript, Rust, C#, JavaScript]
 en_cours:   le prochain chapitre
 ```
