@@ -3,7 +3,7 @@
 <a href="https://zero1fi.github.io/"><img src="assets/banner.svg" width="100%" alt="ZERO1FI — apps, sites, un jeu. Tout est gratuit." /></a>
 
 [![Site](https://img.shields.io/badge/le_site-zero1fi.github.io-d3141c?style=for-the-badge&labelColor=0d0b0c)](https://zero1fi.github.io/)
-[![Épure](https://img.shields.io/badge/nouveau-épure-ebe5d8?style=for-the-badge&labelColor=0d0b0c)](https://zero1fi.github.io/epure/)
+[![Rosace](https://img.shields.io/badge/nouveau-rosace-ebe5d8?style=for-the-badge&labelColor=0d0b0c)](https://zero1fi.github.io/rosace/)
 [![Aoze](https://img.shields.io/badge/aoze-aoze.fr-ebe5d8?style=for-the-badge&labelColor=0d0b0c)](https://aoze.fr)
 [![Ko-fi](https://img.shields.io/badge/soutenir-ko--fi-ebe5d8?style=for-the-badge&labelColor=0d0b0c&logo=kofi&logoColor=ebe5d8)](https://ko-fi.com/aoze_support)
 [![Profile views](https://komarev.com/ghpvc/?username=zero1fi&style=for-the-badge&color=d3141c&label=VUES)](https://github.com/zero1fi)
@@ -29,7 +29,7 @@ base:       France
 classe:     dev autodidacte
 style:      local d'abord / zéro placebo / tout s'annule
 langues:    [TypeScript, Rust, C#, JavaScript]
-nouveau:    Épure, monte ton PC avant de l'acheter
+nouveau:    Rosace, le christianisme expliqué simplement
 en_cours:   le prochain chapitre
 ```
 
@@ -37,7 +37,9 @@ en_cours:   le prochain chapitre
 
 ## 収録作品 — Les chapitres
 
-<p align="center"><a href="https://github.com/zero1fi/epure"><img src="assets/card-epure.svg" width="100%" alt="Nouveau : Épure, configurateur PC en ligne, 21 contrôles de compatibilité, vue 3D." /></a></p>
+<p align="center"><a href="https://github.com/zero1fi/rosace"><img src="assets/card-rosace.jpg" width="100%" alt="Nouveau : Rosace, le christianisme expliqué simplement, avec la Bible entière." /></a></p>
+
+<p align="center"><a href="https://github.com/zero1fi/epure"><img src="assets/card-epure.svg" width="100%" alt="Épure, configurateur PC en ligne, 21 contrôles de compatibilité, vue 3D." /></a></p>
 
 <table>
   <tr>
