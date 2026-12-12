@@ -4,6 +4,8 @@
 
 [![Site](https://img.shields.io/badge/le_site-zero1fi.github.io-d3141c?style=for-the-badge&labelColor=0d0b0c)](https://zero1fi.github.io/)
 [![Rosace](https://img.shields.io/badge/nouveau-rosace-ebe5d8?style=for-the-badge&labelColor=0d0b0c)](https://zero1fi.github.io/rosace/)
+[![Mégapole](https://img.shields.io/badge/nouveau-mégapole-ebe5d8?style=for-the-badge&labelColor=0d0b0c)](https://zero1fi.github.io/megapole/)
+[![Tapis](https://img.shields.io/badge/nouveau-tapis-ebe5d8?style=for-the-badge&labelColor=0d0b0c)](https://zero1fi.github.io/tapis/)
 [![Aoze](https://img.shields.io/badge/aoze-aoze.fr-ebe5d8?style=for-the-badge&labelColor=0d0b0c)](https://aoze.fr)
 [![Ko-fi](https://img.shields.io/badge/soutenir-ko--fi-ebe5d8?style=for-the-badge&labelColor=0d0b0c&logo=kofi&logoColor=ebe5d8)](https://ko-fi.com/aoze_support)
 [![Profile views](https://komarev.com/ghpvc/?username=zero1fi&style=for-the-badge&color=d3141c&label=VUES)](https://github.com/zero1fi)
@@ -29,7 +31,7 @@ base:       France
 classe:     dev autodidacte
 style:      local d'abord / zéro placebo / tout s'annule
 langues:    [TypeScript, Rust, C#, JavaScript]
-nouveau:    Rosace, le christianisme expliqué simplement
+nouveau:    [Rosace, Mégapole, Tapis]
 en_cours:   le prochain chapitre
 ```
 
@@ -42,6 +44,10 @@ en_cours:   le prochain chapitre
 <p align="center"><a href="https://github.com/zero1fi/epure"><img src="assets/card-epure.svg" width="100%" alt="Épure, configurateur PC en ligne, 21 contrôles de compatibilité, vue 3D." /></a></p>
 
 <table>
+  <tr>
+    <td width="50%"><a href="https://github.com/zero1fi/megapole"><img src="assets/card-megapole.svg" width="100%" alt="Nouveau : Mégapole, fond d'écran 3D où chaque appli ouverte devient une tour." /></a></td>
+    <td width="50%"><a href="https://github.com/zero1fi/tapis"><img src="assets/card-tapis.svg" width="100%" alt="Nouveau : Tapis, appli Windows pour noter ses gains et pertes, fichier chiffré." /></a></td>
+  </tr>
   <tr>
     <td width="50%"><a href="https://github.com/zero1fi/aoze"><img src="assets/card-aoze.svg" width="100%" alt="Aoze: upscale, smooth and compress images, GIFs and clips. 100% local." /></a></td>
     <td width="50%"><a href="https://github.com/zero1fi/WindowsUltimate"><img src="assets/card-windowsultimate.svg" width="100%" alt="Windows Ultimate: Windows 11 optimization, measured tweaks, full undo." /></a></td>
